@@ -40,7 +40,7 @@ C может быть размещен перед D(500) и M(1000), чтобы 
 
 import java.util.HashMap;
 
-public class Lesson3 {
+public class Problem13 {
     public static void main(String[] args) {
         System.out.println(romanToInt("III"));
     }
