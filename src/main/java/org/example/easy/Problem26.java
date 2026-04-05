@@ -33,7 +33,7 @@ for (int i = 0; i < k; i++) {
 Пояснение: Ваша функция должна возвращать k = 5, причем первые пять элементов nums должны быть 0, 1, 2, 3 и 4 соответственно.
 Неважно, что вы оставите после возвращаемого значения k (поэтому это подчеркивания).
  */
-public class Lesson6 {
+public class Problem26 {
     public static void main(String[] args) {
         int[] nums = {0,1,1,1,2,2,3,3,4};
         System.out.println(removeDuplicates(nums));

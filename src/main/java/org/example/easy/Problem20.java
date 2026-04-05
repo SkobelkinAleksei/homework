@@ -31,7 +31,7 @@ import java.util.*;
 Входные данные: s = "([)]"
 Вывод: false
  */
-public class Lesson5 {
+public class Problem20 {
     public static void main(String[] args) {
         System.out.println(isValid("()[]{}"));
     }

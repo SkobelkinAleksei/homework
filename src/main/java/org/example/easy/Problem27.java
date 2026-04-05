@@ -43,7 +43,7 @@ for (int i = 0; i < actualLength; i++) {
 Обратите внимание, что пять элементов могут быть возвращены в любом порядке.
 Неважно, что вы оставите после возвращаемого значения k (поэтому это подчеркивания).
  */
-public class Lesson7 {
+public class Problem27 {
     public static void main(String[] args) {
 
         int[] nums = {0,1,2,2,3,0,4,2};

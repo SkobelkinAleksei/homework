@@ -17,7 +17,7 @@ package org.example.easy;
  Выходные данные: -1
  Пояснение: "leeto" не встречается в "leetcode", поэтому возвращаем -1.
  */
-public class Lesson8 {
+public class Problem28 {
     public static void main(String[] args) {
         System.out.println(strStr1("привет", "вет"));
         System.out.println(strStr2("привет", "вет"));

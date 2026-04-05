@@ -21,7 +21,7 @@ package org.example.easy;
  Пояснение: 01 читается справа налево. Следовательно, это не палиндром.
  */
 
-public class Lesson2 {
+public class Problem9 {
     public static void main(String[] args) {
         System.out.println(isPalindrome(1234567899));
     }

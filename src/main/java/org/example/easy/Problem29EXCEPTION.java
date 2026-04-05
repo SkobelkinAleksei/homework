@@ -26,7 +26,7 @@ package org.example.easy;
 https://leetcode.com/problems/divide-two-integers/
 ТЕСТЫ НЕ ПРОШЛИ
  */
-public class LessonEXCEPTION9 {
+public class Problem29EXCEPTION {
     public static void main(String[] args) {
         System.out.println(divide(2147483647, -1));
     }
