@@ -15,7 +15,7 @@ package org.example.easy;
 Выходные данные: ""
 Пояснение: У входных строк нет общего префикса.
  */
-public class Lesson4 {
+public class Problem14 {
     public static void main(String[] args) {
         String[] strs = new String[]{"flower","flow","flight"};
         System.out.println(longestCommonPrefix(strs));
