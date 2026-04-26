@@ -23,7 +23,7 @@ import java.util.Arrays;
 
 import static java.util.Arrays.*;
 
-public class Problem1 {
+public class Problem1 implements Cloneable {
     public static void main(String[] args) {
         int[] nums = {2, 5, 4, 7, 11, 15};
         int target = 1;
